@@ -1,0 +1,18 @@
+{
+  "name": "qutip",
+  "version": "1.0.0",
+  "title": "مكتبة qutip للغة APL",
+  "description": "ديناميكا كمية. كلمات عربية للغة APL تلف حزمة qutip.",
+  "entry": "qutip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qutip"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qutip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qutip"
+}
